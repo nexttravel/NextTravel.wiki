@@ -3,7 +3,7 @@
 
 1. Edit coordinate index
 
-1. Create an Excel to import to DB 
+1. Create an Excel to export to DB 
 
 1. Create Table and Insert Data
  
