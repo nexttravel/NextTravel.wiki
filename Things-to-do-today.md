@@ -1,4 +1,3 @@
-# Things to do today 
 ### 6, Jun, 2019
 
 1. Edit coordinate index
