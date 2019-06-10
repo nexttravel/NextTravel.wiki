@@ -1,5 +1,3 @@
-### 6, Jun, 2019
-
 1. Edit coordinate index
 
 1. Create an Excel to export to DB 
